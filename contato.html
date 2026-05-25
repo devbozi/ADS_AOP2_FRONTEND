@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Ritmo Livre</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">♫</div>
+            <div>
+                <h1>Ritmo <span>Livre</span></h1>
+                <p>Sinta. Descubra. Viva música.</p>
+            </div>
+        </div>
+
+        <nav>
+            <div class="icons">
+                <img src="assets/home.png" alt="home">
+                <a href="index.html">Home</a>
+            </div>
+
+            <div class="icons">
+                <img src="assets/music.png" alt="music">
+                <a href="generos.html">Gêneros</a>
+            </div>
+
+            <div class="icons">
+                <img src="assets/star.png" alt="star">
+                <a href="artistas.html">Artistas</a>
+            </div>
+
+            <div class="icons">
+                <img src="assets/headset.png" alt="headset">
+                <a href="playlists.html">Playlists</a>
+            </div>
+
+            <div class="icons">
+                <img src="assets/paste.png" alt="paste">
+                <a href="albuns.html">Álbuns</a>
+            </div>
+
+            <div class="icons">
+                <img src="assets/phone.png" alt="phone">
+                <a href="contato.html">Contatos</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="info-section">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">
+                Tem alguma dúvida, crítica, elogio ou quer sugerir um tema para o nosso blog? Escreva para nós!
+            </p>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Nossos Canais</h3>
+                    <p style="margin-bottom: 12px; color: #cbd5e1;">
+                        Fale diretamente com nossa equipe editorial ou comercial através das informações abaixo:
+                    </p>
+                    <p style="margin-bottom: 8px; color: #9ca3af;">
+                        <strong>E-mail:</strong> contato@ritmolivre.com.br
+                    </p>
+                    <p style="margin-bottom: 8px; color: #9ca3af;">
+                        <strong>Telefone:</strong> (11) 99999-8888
+                    </p>
+                    <p style="margin-bottom: 8px; color: #9ca3af;">
+                        <strong>Endereço:</strong> Av. Paulista, 1000 - São Paulo, SP
+                    </p>
+                </div>
+
+                <div class="info-box" style="grid-column: span 2;">
+                    <h3>Envie uma Mensagem</h3>
+                    <form class="contato-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso! Obrigado pelo contato.'); this.reset();">
+                        <input type="text" placeholder="Seu Nome Completo" required>
+                        <input type="email" placeholder="Seu E-mail" required>
+                        <input type="text" placeholder="Assunto" required>
+                        <textarea placeholder="Sua Mensagem..." rows="6" required></textarea>
+                        <button type="submit" class="btn-primary" style="align-self: flex-start;">Enviar Mensagem →</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>♫ Ritmo <span>Livre</span></h2>
+                <p>A música conecta pessoas.</p>
+            </div>
+
+            <div>
+                <h3>Navegação</h3>
+                <a href="index.html">Home</a>
+                <a href="generos.html">Gêneros</a>
+                <a href="artistas.html">Artistas</a>
+                <a href="playlists.html">Playlists</a>
+                <a href="albuns.html">Álbuns</a>
+                <a href="contato.html">Contatos</a>
+            </div>
+
+            <div>
+                <h3>Redes Sociais</h3>
+                <p>Instagram</p>
+                <p>Spotify</p>
+                <p>YouTube</p>
+                <p>Facebook</p>
+            </div>
+        </div>
+
+        <p class="copy">© 2026 Ritmo Livre. Todos os direitos reservados.</p>
+    </footer>
+
+    <audio id="musica-fundo" loop>
+        <source src="music/fundo.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="botao-musica">♫ Tocar música</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

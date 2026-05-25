@@ -1,0 +1,87 @@
+@media (max-width: 1200px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-text h2 {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        height: 420px;
+    }
+}
+
+@media (max-width: 700px) {
+    main {
+        padding: 50px 5%;
+    }
+
+    .hero-text h2 {
+        font-size: 40px;
+    }
+
+    .descricao {
+        font-size: 17px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .destaques h2,
+    .section-title {
+        font-size: 34px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .logo h1 {
+        font-size: 28px;
+    }
+
+    #botao-musica {
+        right: 16px;
+        bottom: 16px;
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+}
